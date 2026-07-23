@@ -1,6 +1,6 @@
 # **Privacy Policy** 
 
-*Updated August 21, 2026*
+*Effective August 21, 2026*
 
 ---
 
@@ -102,7 +102,7 @@ If you access the Services through a Business Customer, direct requests about Cu
 
 We share personal information only in the limited ways described below. We do not sell personal information, and we do not share it for cross-context behavioral advertising.
 
-**Sub-Processors.** We use third-party service providers to help operate, deliver, and improve the Services, including cloud infrastructure providers, analytics providers, and authentication services. These providers process personal information on our behalf as reasonably necessary to provide, operate, maintain, support, secure, or improve the Services
+**Sub-Processors.** We use third-party service providers to help operate, deliver, and improve the Services, including cloud infrastructure providers, analytics providers, and authentication services. These providers process personal information on our behalf as reasonably necessary to provide, operate, maintain, support, secure, or improve the Services.
 
 **Legal process and compliance.** We may disclose personal information when the law requires it, or in response to a valid legal process like a subpoena, warrant, court order, or lawful request from a government authority or law enforcement agency. 
 
@@ -118,7 +118,7 @@ We share personal information only in the limited ways described below. We do no
 
 PlayerSense is an AI-native platform. AI and machine learning development are central to the Services we provide.
 
-We may use Customer Data to provide, operate, maintain, support, secure, and improve the Services, as described in the MSA. We do not use Customer Data in identifiable form to train or fine-tune general-purpose foundation models or large language models except as authorized by the applicable Business Customer. For AI Development, we use De-Identified Data, meaning data derived from the Services that has been de-identified so that it does not identify, and cannot reasonably be used to identify, any individual, organization, or user.
+We may use Customer Data to provide, operate, maintain, support, secure, and improve the Services, as described in the MSA. We do not use Customer Data in identifiable form to train or fine-tune general-purpose foundation models or large language models except as expressly authorized in writing by the applicable Business Customer and as permitted by applicable law. Except for such authorized use, we use De-Identified Data for AI Development, meaning data derived from the Services that has been de-identified so that it does not identify, and cannot reasonably be used to identify, any individual, organization, or user.
 
 We may use such De-Identified Data for analytics, benchmarking, product development, research, and the development and improvement of machine learning and AI systems. We maintain and use this information in de-identified form and do not attempt to re-identify it, except as required by law.
 
@@ -128,7 +128,7 @@ We may use such De-Identified Data for analytics, benchmarking, product developm
 
 We retain personal information for as long as needed to provide the Services and fulfill the purposes described in this Policy, unless a longer period is required by law.
 
-* **Customer Data.** Retained under the MSA for the duration of the applicable Order Form, plus a thirty (30) day period after expiration or termination during which Business Customers may request an export. Thereafter, PlayerSense will delete or de-identify Customer Data in the ordinary course in accordance with its standard retention practices. Customer Data may remain in routine backup archives until deleted in the ordinary course and may be retained longer where required by law.  
+* **Customer Data.** Retained under the MSA for the duration of the Business Customer’s access to the Services, plus a thirty (30) day period after that access ends during which the Business Customer may request an export. Thereafter, PlayerSense will delete or de-identify Customer Data in the ordinary course in accordance with its standard retention practices. Customer Data may remain in routine backup archives until deleted in the ordinary course and may be retained longer where required by law.  
     
 * **Account Information.** Retained for the duration of the account and up to three (3) years after the account closes.  
     
@@ -187,7 +187,7 @@ If you live outside the United States, Canada, or the United Kingdom, the terms 
 Several U.S. states have privacy laws that give residents additional rights, including the California Consumer Privacy Act ("CCPA"), the Colorado Privacy Act, the Virginia Consumer Data Protection Act, and similar frameworks in other states. Where these laws apply to our processing, we will honor the rights and obligations they create.
 
 PlayerSense's Services are directed primarily at business entities and professional users. We do not sell personal information or use it for cross-context behavioral advertising.  
-Some jurisdictions impose specific requirements on the collection, use, storage, retention, disclosure, and destruction of biometric identifiers or biometric information. Where Business Customers submit physical performance, video, image, or similar data through the Services, or where the Parties separately agree to enable biometric processing, the applicable Business Customer is responsible for determining whether biometric privacy laws apply and for obtaining any required notices, consents, releases, or authorizations before submitting such information to the Services. PlayerSense processes such information solely as a service provider on behalf of the applicable Business Customer and relies on the Business Customer’s confirmation that all required legal prerequisites have been satisfied prior to submission.
+Some jurisdictions impose specific requirements on the collection, use, storage, retention, disclosure, and destruction of biometric identifiers or biometric information. Where Business Customers submit physical performance, video, image, or similar data through the Services, or where the Parties separately agree in writing to enable biometric processing, the applicable Business Customer is responsible for determining whether biometric privacy laws apply and for obtaining any required notices, consents, releases, or authorizations before submitting such information to the Services. PlayerSense processes such information solely as a service provider on behalf of the applicable Business Customer and relies on the Business Customer’s confirmation that all required legal prerequisites have been satisfied prior to submission. Nothing in this section limits PlayerSense’s obligations under applicable law with respect to its own collection, storage, use, or processing of biometric information.
 
 If you live in a state with applicable privacy rights and want to exercise them, email us at legal@playersense.pro with the subject line "State Privacy Request."
 
@@ -278,4 +278,3 @@ We do not currently operate in the European Union or United Kingdom in a way tha
 **Updates to This Policy**
 
 We may update this Privacy Policy as our practices, technology, or legal obligations change. When we make material changes, we will update the Effective Date at the top of this page and give at least 30 days' notice by email or through the Services before the changes take effect. Your continued use of the Services after the effective date of an update means you accept the updated Policy. If you do not accept it, stop using the Services. To request a copy of a prior version of this Privacy Policy, email [legal@playersense.pro](mailto:legal@playersense.pro). 
-
